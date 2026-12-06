@@ -5,7 +5,7 @@
 | Field        | Details                                  |
 |--------------|------------------------------------------|
 | Student Name | Ali Ibrahim Subhan                       |
-| Student ID   | CSC-23F-171                              |
+| Student ID   | CSC-23F-131                              |
 | Course       | Software Testing and Quality Assurance   |
 | Instructor   | Hassan Raza                              |
 | Section      | CS7C (Evening)                           |
