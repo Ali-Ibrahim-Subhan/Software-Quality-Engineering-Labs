@@ -1,3 +1,8 @@
+# ==============================================================================
+# Student Name : Ali Ibrahim Subhan
+# Student ID   : CSC-23F-131
+# Course / Lab : Software Quality Assurance (SQA) - Selenium WebDriver Lab
+# ==============================================================================
 
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
